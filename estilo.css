@@ -82,3 +82,25 @@ h2 {
 .cancion a:hover {
     background: #a81760;
 }
+
+.datos-estudiante {
+    max-width: 750px;
+    margin: 50px auto 20px;
+    padding: 25px;
+    background: #ffffff;
+    border: 3px solid #ff4fa3;
+    border-radius: 18px;
+    color: #292029;
+}
+
+.datos-estudiante h2 {
+    color: #e82e8b;
+    margin-bottom: 20px;
+}
+
+.datos-estudiante p {
+    background: #fce4f0;
+    padding: 12px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
